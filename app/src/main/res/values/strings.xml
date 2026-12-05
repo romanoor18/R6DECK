@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="power_service_summary">Sleep, power off, restart and Controller style from R6DECK</string>
+    <string name="power_service_desc">Lets R6DECK\'s power button put your device to sleep, shut it down or restart it, and lets the Controller page switch the Controller style (XBox / Retro). Sleep turns the screen off like a short press of the power key; for power off and restart R6DECK opens the system power menu and presses the button for you; for the Controller style it opens Quick Settings, presses the Controller style tile and closes it again. It only looks at the system UI, and only right after you ask for one of these. Nothing is collected or sent anywhere.</string>
+</resources>

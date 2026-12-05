@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R6DECK Power: opens the system power menu and presses Power off / Restart in it, switches the
+     Controller style tile, and presses "Clear all" in Recents for Clean. Only the system UI and the
+     Recents screen (launcher3) are watched, and only right after you used one of those buttons. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/power_service_desc"
+    android:summary="@string/power_service_summary"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagIncludeNotImportantViews"
+    android:canRetrieveWindowContent="true"
+    android:notificationTimeout="80"
+    android:packageNames="com.android.systemui,com.android.launcher3" />

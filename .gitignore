@@ -1,0 +1,20 @@
+# Dibuat ulang oleh Gradle setiap build
+build/
+.gradle/
+.kotlin/
+
+# Path Android SDK di PC-mu (berisi nama user Windows)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+
+# APK diunggah ke halaman Releases, bukan ke kode
+*.apk
+*.aab
+
+# Kunci tanda tangan jangan pernah ikut ter-upload
+*.jks
+*.keystore
