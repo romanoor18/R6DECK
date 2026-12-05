@@ -127,10 +127,3 @@ Folder di `Roms/` (memori internal atau SD card) yang namanya dikenali, misalnya
 otomatis dibuatkan sistem dengan emulator yang terpasang. Gambar lokal (`Imgs/`, `covers/`,
 `fanart/`, `logos/` di folder ROM) diprioritaskan.
 
-## Hak cipta — repo ini harus tetap private
-Suara di `app/src/main/res/raw/` bukan milik proyek ini:
-- `boot_chime.wav`: suara boot Steam Deck (Valve)
-- `sfx_*.wav`: suara menu PS5 (Sony)
-
-Keduanya hanya untuk pemakaian pribadi. Kalau repo ini mau dibuat public, ganti dulu semua suara itu
-dengan suara milik sendiri. Font Plus Jakarta Sans memakai SIL Open Font License.
